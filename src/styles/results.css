@@ -1,0 +1,103 @@
+.results-page{
+
+  min-height:100vh;
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+  padding:30px;
+}
+
+.results-card{
+
+  background:white;
+
+  width:100%;
+
+  max-width:600px;
+
+  border-radius:30px;
+
+  padding:40px;
+
+  text-align:center;
+
+  box-shadow:
+  var(--shadow);
+}
+
+.trophy{
+
+  font-size:80px;
+
+  margin-bottom:20px;
+
+  animation:
+  bounce 2s infinite;
+}
+
+@keyframes bounce{
+
+  0%,100%{
+    transform:translateY(0);
+  }
+
+  50%{
+    transform:translateY(-10px);
+  }
+}
+
+.score-display{
+
+  width:140px;
+  height:140px;
+
+  margin:25px auto;
+
+  border-radius:50%;
+
+  display:flex;
+
+  justify-content:center;
+  align-items:center;
+
+  font-size:48px;
+
+  font-weight:700;
+
+  color:white;
+
+  background:
+  linear-gradient(
+  135deg,
+  #16C47F,
+  #0EA5E9
+  );
+}
+
+.tips-card{
+
+  margin-top:25px;
+
+  background:#F5FAF8;
+
+  border-radius:20px;
+
+  padding:20px;
+
+  text-align:left;
+}
+
+.results-buttons{
+
+  display:flex;
+
+  justify-content:center;
+
+  gap:15px;
+
+  margin-top:30px;
+}

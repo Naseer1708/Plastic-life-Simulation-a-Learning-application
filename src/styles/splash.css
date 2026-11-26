@@ -1,0 +1,255 @@
+.splash{
+
+  min-height:100vh;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  background:
+  linear-gradient(
+    135deg,
+    var(--green),
+    var(--blue)
+  );
+
+  color:white;
+
+  overflow:hidden;
+}
+
+.splash-content{
+
+  display:flex;
+
+  flex-direction:column;
+
+  align-items:center;
+
+  text-align:center;
+}
+
+/* ==========================
+   RECYCLE ICON
+========================== */
+
+.recycle-icon{
+
+  position:relative;
+
+  font-size:90px;
+
+  margin-bottom:20px;
+
+  animation:
+  float 3s ease-in-out infinite;
+}
+
+/* SHADOW UNDER ICON */
+
+.recycle-icon::after{
+
+  content:"";
+
+  position:absolute;
+
+  left:50%;
+
+  bottom:-18px;
+
+  transform:
+  translateX(-50%);
+
+  width:70px;
+  height:16px;
+
+  border-radius:50%;
+
+  background:
+  rgba(0,0,0,.20);
+
+  filter:blur(8px);
+
+  animation:
+  shadowFloat 3s ease-in-out infinite;
+}
+
+@keyframes float{
+
+  0%{
+    transform:translateY(0);
+  }
+
+  50%{
+    transform:translateY(-15px);
+  }
+
+  100%{
+    transform:translateY(0);
+  }
+}
+
+@keyframes shadowFloat{
+
+  0%{
+    transform:
+    translateX(-50%)
+    scale(1);
+    opacity:.25;
+  }
+
+  50%{
+    transform:
+    translateX(-50%)
+    scale(.75);
+    opacity:.12;
+  }
+
+  100%{
+    transform:
+    translateX(-50%)
+    scale(1);
+    opacity:.25;
+  }
+}
+
+/* ==========================
+   TITLE
+========================== */
+
+.splash h1{
+
+  position:relative;
+
+  font-size:68px;
+
+  font-weight:700;
+
+  color:
+  rgb(
+    206,
+    219,
+    247
+  );
+
+  cursor:pointer;
+
+  transition:
+  transform .4s ease,
+  letter-spacing .4s ease,
+  text-shadow .4s ease;
+}
+
+.splash h1:hover{
+
+  transform:
+  scale(1.03);
+
+  letter-spacing:2px;
+
+  text-shadow:
+  0 0 10px rgba(
+    255,
+    255,
+    255,
+    .5
+  ),
+
+  0 0 20px rgba(
+    22,
+    196,
+    127,
+    .5
+  ),
+
+  0 0 40px rgba(
+    14,
+    165,
+    233,
+    .4
+  );
+}
+
+
+
+
+/* ==========================
+   SUBTITLE
+========================== */
+
+.splash p{
+
+  margin-top:15px;
+
+  font-size:22px;
+
+  opacity:.95;
+
+  color:white;
+}
+
+/* ==========================
+   BUTTON
+========================== */
+
+.primary-btn{
+
+  margin-top:40px;
+
+  border:none;
+
+  padding:
+  16px 34px;
+
+  border-radius:999px;
+
+  background:white;
+
+  color:var(--green);
+
+  font-weight:600;
+
+  font-size:18px;
+
+  cursor:pointer;
+
+  transition:
+  transform .3s ease,
+  box-shadow .3s ease,
+  background .3s ease;
+}
+
+.primary-btn:hover{
+
+  transform:
+  translateY(-5px)
+  scale(1.03);
+
+  background:
+  #F8FAFF;
+
+  box-shadow:
+
+  0 0 20px rgba(106, 203, 245, 0.8),
+
+  0 5px 10px rgba(
+    59,
+    130,
+    246,
+    .6
+  ),
+
+  0 0 70px rgba(
+    59,
+    130,
+    246,
+    .4
+  ),
+
+  0 15px 30px rgba(
+    59,
+    130,
+    246,
+    .35
+  );
+}

@@ -1,0 +1,26 @@
+:root{
+  --green:#16C47F;
+  --blue:#0EA5E9;
+  --bg:#F5FAF8;
+
+  --shadow:
+  0 8px 24px rgba(0,0,0,.08);
+
+  --hover-shadow:
+  0 20px 40px rgba(22,196,127,.20);
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:var(--bg);
+}
